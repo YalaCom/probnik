@@ -142,5 +142,124 @@
     "article": "House sparrow",
     "file": "House Sparrows chirping.ogg",
     "existing": false
+  },
+  "hamster": {
+    "name": "Хомяк",
+    "article": "Golden hamster",
+    "file": null,
+    "existing": false,
+    "external": {
+      "page": "https://freesound.org/people/lusania/sounds/815243/",
+      "id": 815243,
+      "author": "lusania",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "guineapig": {
+    "name": "Морская свинка",
+    "article": "Guinea pig",
+    "file": "Guinea Pig Chirping.ogg",
+    "existing": false
+  },
+  "parrot": {
+    "name": "Попугай",
+    "article": "Budgerigar",
+    "file": "Budgerigar chirping.ogg",
+    "existing": false
+  },
+  "rabbit": {
+    "name": "Кролик",
+    "article": "European rabbit",
+    "file": "Rabbit oinks and squeaks.wav",
+    "existing": false
+  },
+  "chick": {
+    "name": "Цыплёнок",
+    "article": "Chicken",
+    "file": null,
+    "existing": false,
+    "external": {
+      "page": "https://freesound.org/people/DrinkingWindGames/sounds/572954/",
+      "id": 572954,
+      "author": "DrinkingWindGames",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "image": "Yellow Chick.jpg"
+  },
+  "gosling": {
+    "name": "Гусёнок",
+    "article": "Canada goose",
+    "file": null,
+    "existing": false,
+    "image": "Canada Goose Gosling.jpg"
+  },
+  "bear": {
+    "name": "Медведь",
+    "article": "Bear",
+    "file": "Bear growl.ogg",
+    "existing": false
+  },
+  "fox": {
+    "name": "Лиса",
+    "article": "Red fox",
+    "file": "Red Fox (Vulpes vulpes) (W1CDR0001529 BD12).ogg",
+    "existing": false
+  },
+  "squirrel": {
+    "name": "Белка",
+    "article": "Douglas squirrel",
+    "file": "Tamiasciurus douglasii.ogg",
+    "existing": false
+  },
+  "hedgehog": {
+    "name": "Ёжик",
+    "article": "European hedgehog",
+    "file": "Hedgehog O.ogg",
+    "existing": false
+  },
+  "lion": {
+    "name": "Лев",
+    "article": "Lion",
+    "file": "Lion raring-sound1TamilNadu178.ogg",
+    "existing": false
+  },
+  "tiger": {
+    "name": "Тигр",
+    "article": "Tiger",
+    "file": "Sumatran tiger (Panthera tigris sumatrae) vocalising.webm",
+    "existing": false
+  },
+  "elephant": {
+    "name": "Слон",
+    "article": "African bush elephant",
+    "file": "Elephant voice - trumpeting.ogg",
+    "existing": false
+  },
+  "monkey": {
+    "name": "Обезьянка",
+    "article": "Stump-tailed macaque",
+    "file": "Sound-of-stump-tailed-macaque-(macaca-arctoides).ogg",
+    "existing": false
+  },
+  "dolphin": {
+    "name": "Дельфин",
+    "article": "Bottlenose dolphin",
+    "file": null,
+    "existing": false,
+    "external": {
+      "page": "https://opengameart.org/content/dolphin-sounds",
+      "url": "https://opengameart.org/sites/default/files/dolphin_clicks_0.ogg",
+      "author": "ZooSpensefull.com; AntumDeluge",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "seal": {
+    "name": "Тюлень",
+    "article": "Southern elephant seal",
+    "file": "AudioElleSeals.oga",
+    "existing": false
   }
 }

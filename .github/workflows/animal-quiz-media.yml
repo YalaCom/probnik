@@ -20,6 +20,13 @@ jobs:
       - name: Download verified photo and animal recordings
         shell: bash
         run: PYTHONPATH=/tmp/lapki-ffmpeg python3 scripts/animal-quiz-media.py
+      - name: Validate source and manifest
+        run: |
+          python3 -m py_compile scripts/animal-quiz-media.py
+          node --check assets/animal-quiz-media.js
+          node --check scripts/test-lapki-v3.cjs
+          python3 -c "import re,pathlib; s=pathlib.Path('index.html').read_text(); pathlib.Path('/tmp/lapki-inline.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',s,re.S)))"
+          node --check /tmp/lapki-inline.js
       - name: Save actual files and media manifest
         shell: bash
         run: |
@@ -31,4 +38,4 @@ jobs:
             git push
           fi
 
-# Refresh curated single-animal photos.
+# Expand animal quiz with validated local media, preserving existing animals.

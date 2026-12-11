@@ -36,8 +36,8 @@ def image_valid(b):return len(b)>200 and (b[:3]==b'\xff\xd8\xff' or b[:8]==b'\x8
 def save_photo(id,item):
     # English Wikipedia's lead photograph, then license and source checked at Commons.
     overrides={'cricket':'Feldgrille Gryllus campestris.jpg','dog':'GoldenRetrieverStanding.JPG','hen':'Hen chicken.jpg','rooster':'Domestic Rooster.jpg','duck':'Anas platyrhynchos domesticus 001.jpg'}
-    if id in overrides:
-        file=overrides[id]
+    if item.get('image') or id in overrides:
+        file=item.get('image') or overrides[id]
         page={}
     else:
         q=api(WIKI,action='query',titles=item['article'],redirects=1,prop='pageimages',piprop='name|thumbnail',pithumbsize=640,pilicense='free')
@@ -122,57 +122,70 @@ def process(pair):
     except Exception as e: errors['image']=str(e)[:250]
     print(id, result, errors,flush=True)
     return id,result,credits,errors
-# Refresh only curated photos on subsequent runs.
+
+# Expand the quiz without replacing the existing verified media.
+# Only complete, locally stored pairs enter the manifest.
+def new_audio(id,item):
+    if not FFMPEG: raise ValueError('ffmpeg required')
+    external=item.get('external')
+    if external:
+        c=dict(file=item['name'],author=external['author'],license=external['license'],license_url=external['license_url'],source=external['page'])
+        url=external.get('url')
+        if not url:
+            # Use only the freely published player preview, not account-only originals.
+            raw=html.unescape(get(external['page']).decode('utf-8','replace')).replace('\\/','/')
+            pattern=r'https://(?:cdn|www)\.freesound\.org/previews/\d+/'+str(external['id'])+r'_\d+-(?:hq|lq)\.mp3'
+            links=re.findall(pattern,raw)
+            if not links: raise ValueError('Public preview not exposed')
+            url=next((x for x in links if '-hq.mp3' in x),links[0])
+    else:
+        if not item.get('file'): raise ValueError('No verified isolated call source')
+        info=image_info(item['file']);c=credit(info,item['file']);url=info['url']
+    b=get(url)
+    if len(b)<100: raise ValueError('Empty recording')
+    with tempfile.TemporaryDirectory() as td:
+        src=pathlib.Path(td)/'source';src.write_bytes(b)
+        dest=pathlib.Path(td)/'clip.mp3'
+        cmd=[FFMPEG,'-nostdin','-v','error','-y','-i',str(src),'-map','0:a:0','-vn','-af','silenceremove=start_periods=1:start_duration=0.05:start_threshold=-48dB,loudnorm=I=-23:TP=-3:LRA=7,afade=t=in:d=0.04','-t','4.5','-ac','1','-ar','44100','-codec:a','libmp3lame','-b:a','96k',str(dest)]
+        subprocess.run(cmd,check=True,capture_output=True,timeout=60)
+        data=dest.read_bytes()
+        if not mp3_valid(data): raise ValueError('Invalid converted audio')
+        check=subprocess.run([FFMPEG,'-nostdin','-i',str(dest),'-af','volumedetect','-f','null','-'],capture_output=True,text=True,timeout=30,check=True)
+        peak=re.search(r'max_volume:\s*(-?[\d.]+)\s*dB',check.stderr)
+        if not peak or float(peak.group(1)) < -40: raise ValueError('Silent recording')
+        result=AUDIO/(id+'.mp3');result.write_bytes(data)
+    c['changes']='Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.'
+    return './'+result.as_posix(),c
 previous_path=ROOT/'assets/animal-quiz-report.json'
-if previous_path.exists():
-    previous=json.loads(previous_path.read_text())
-    oldmedia=previous['media']
-    edits=['cricket','dog','hen','rooster','duck']
-    oldcredits=(ROOT/'assets/animal-quiz-credits.md').read_text()
-    def photo_refresh(id):
-        try:
-            path,c=save_photo(id,SOURCES[id])
-            return id,path,c,None
-        except Exception as e:return id,None,None,str(e)[:250]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        changes=list(pool.map(photo_refresh,edits))
-    for id,path,c,error in changes:
-        if path:
-            oldmedia.setdefault(id,{})['image']=path
-            if id in previous['errors']:
-                previous['errors'][id].pop('image',None)
-                previous['errors'][id].pop('image_refresh',None)
-                if not previous['errors'][id]:previous['errors'].pop(id)
-            name=SOURCES[id]['name']
-            start=oldcredits.index('## '+name+'\n')
-            end=oldcredits.find('\n## ',start+1)
-            if end<0:end=len(oldcredits)
-            block=oldcredits[start:end]
-            block=re.sub(r'^- image:.*(?:\n(?!- |## |\s*$)[^\n]*)*','',block,flags=re.M)
-            block=re.sub(r'^- Не удалось получить: image\s*','',block,flags=re.M)
-            line=f'- image: [{c["file"]}]({c["source"]}); автор: {c["author"]}; лицензия: {c["license"]} {c.get("license_url","")}.'
-            oldcredits=oldcredits[:start]+block.rstrip()+'\n'+line+'\n\n'+oldcredits[end:].lstrip('\n')
-        else:
-            previous['errors'].setdefault(id,{})['image_refresh']=error
-    previous['image_count']=sum('image' in r for r in oldmedia.values())
-    (ROOT/'assets/animal-quiz-media.js').write_text('window.LAPKI_ANIMAL_MEDIA = '+json.dumps(oldmedia,ensure_ascii=False,indent=2)+';\n')
-    previous_path.write_text(json.dumps(previous,ensure_ascii=False,indent=2)+'\n')
-    (ROOT/'assets/animal-quiz-credits.md').write_text(oldcredits)
-    print(json.dumps(previous,ensure_ascii=False),flush=True)
-    raise SystemExit(0)
-with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-    records=list(pool.map(process,SOURCES.items()))
-media={id:r for id,r,c,e in records if r}
-report={'audio_count':sum('audio' in r for _,r,_,_ in records),'image_count':sum('image' in r for _,r,_,_ in records),'errors':{id:e for id,r,c,e in records if e},'media':media}
+previous=json.loads(previous_path.read_text())
+media=previous['media']
+errors=previous.setdefault('errors',{})
+credits_path=ROOT/'assets/animal-quiz-credits.md'
+def complete(r):
+    return all(r.get(k) and (ROOT/r[k]).is_file() for k in ('audio','image'))
+def expand(pair):
+    id,item=pair
+    result={};credits={};err={}
+    for kind,fn in [('audio',new_audio),('image',save_photo)]:
+        try: result[kind],credits[kind]=fn(id,item)
+        except Exception as e: err[kind]=str(e)[:300]
+    print(id,result,err,flush=True)
+    return id,result,credits,err
+pending=[(id,item) for id,item in SOURCES.items() if not complete(media.get(id,{})) and not item['existing']]
+with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    records=list(pool.map(expand,pending))
+lines=[]
+for id,result,credits,err in records:
+    if complete(result):
+        media[id]=result;errors.pop(id,None)
+        lines+=['','## '+SOURCES[id]['name'],'']
+        for kind,c in credits.items():
+            lines+=[f'- {kind}: [{c["file"]}]({c["source"]}); автор: {c["author"]}; лицензия: {c["license"]} {c.get("license_url","")}. {c.get("changes","")}']
+    else:
+        errors[id]=err
+previous['audio_count']=sum('audio' in r for r in media.values())
+previous['image_count']=sum('image' in r for r in media.values())
 (ROOT/'assets/animal-quiz-media.js').write_text('window.LAPKI_ANIMAL_MEDIA = '+json.dumps(media,ensure_ascii=False,indent=2)+';\n')
-(ROOT/'assets/animal-quiz-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-lines=['# Угадай животное — источники медиа','', 'Фотографии и записи хранятся локально. Исходные звуки старых животных указаны в AUDIO-CREDITS.md.','']
-for id,r,credits,e in records:
-    lines += ['## '+SOURCES[id]['name'],'']
-    for kind,c in credits.items():
-        if not c:continue
-        lines += [f'- {kind}: [{c["file"]}]({c["source"]}); автор: {c["author"]}; лицензия: {c["license"]} {c.get("license_url","")}. {c.get("changes","")}']
-    if e:lines += ['- Не удалось получить: '+', '.join(e)]
-    lines+=['']
-(ROOT/'assets/animal-quiz-credits.md').write_text('\n'.join(lines))
-print(json.dumps(report,ensure_ascii=False),flush=True)
+previous_path.write_text(json.dumps(previous,ensure_ascii=False,indent=2)+'\n')
+if lines: credits_path.write_text(credits_path.read_text().rstrip()+'\n'+'\n'.join(lines)+'\n')
+print(json.dumps(previous,ensure_ascii=False),flush=True)

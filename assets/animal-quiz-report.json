@@ -1,12 +1,9 @@
 {
-  "audio_count": 38,
-  "image_count": 38,
+  "audio_count": 39,
+  "image_count": 39,
   "errors": {
     "gosling": {
       "audio": "No verified isolated call source"
-    },
-    "bear": {
-      "image": "Unverified or incompatible license FAL"
     }
   },
   "media": {
@@ -161,6 +158,10 @@
     "seal": {
       "audio": "./assets/audio/animal-quiz/seal.mp3",
       "image": "./assets/images/animal-quiz/seal.jpg"
+    },
+    "bear": {
+      "audio": "./assets/audio/animal-quiz/bear.mp3",
+      "image": "./assets/images/animal-quiz/bear.jpg"
     }
   }
 }

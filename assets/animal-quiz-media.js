@@ -150,5 +150,9 @@ window.LAPKI_ANIMAL_MEDIA = {
   "seal": {
     "audio": "./assets/audio/animal-quiz/seal.mp3",
     "image": "./assets/images/animal-quiz/seal.jpg"
+  },
+  "bear": {
+    "audio": "./assets/audio/animal-quiz/bear.mp3",
+    "image": "./assets/images/animal-quiz/bear.jpg"
   }
 };

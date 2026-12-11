@@ -173,4 +173,9 @@ derivative work: Dana boomer (talk); лицензия: CC BY-SA 3.0 http://creat
 ## Тюлень
 
 - audio: [AudioElleSeals.oga](https://commons.wikimedia.org/wiki/File:AudioElleSeals.oga); автор: Hullwarren; лицензия: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
-- image: [2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg](https://commons.wikimedia.org/wiki/File:2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg); автор: Antoine Lamielle; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+- image: [2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg](https://commons.wikimedia.org/wiki/File:2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg); автор: Antoine Lamielle; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0.
+
+## Медведь
+
+- audio: [Bear growl.ogg](https://commons.wikimedia.org/wiki/File:Bear_growl.ogg); автор: Shizhao; лицензия: CC BY 3.0 https://creativecommons.org/licenses/by/3.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [European Brown Bear.jpg](https://commons.wikimedia.org/wiki/File:European_Brown_Bear.jpg); автор: Francis C. Franklin; лицензия: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0. 

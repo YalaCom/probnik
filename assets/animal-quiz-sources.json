@@ -199,7 +199,8 @@
     "name": "Медведь",
     "article": "Bear",
     "file": "Bear growl.ogg",
-    "existing": false
+    "existing": false,
+    "image": "European Brown Bear.jpg"
   },
   "fox": {
     "name": "Лиса",

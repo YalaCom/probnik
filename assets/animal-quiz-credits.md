@@ -103,4 +103,74 @@ derivative work: Dana boomer (talk); лицензия: CC BY-SA 3.0 http://creat
 ## Воробей
 
 - audio: [House Sparrows chirping.ogg](https://commons.wikimedia.org/wiki/File:House_Sparrows_chirping.ogg); автор: QWerk; лицензия: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0. Converted to mono MP3, first 4.5 seconds.
-- image: [House_sparrow_male_in_Prospect_Park_(53532).jpg](https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg); автор: Rhododendrites; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+- image: [House_sparrow_male_in_Prospect_Park_(53532).jpg](https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg); автор: Rhododendrites; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0.
+
+## Хомяк
+
+- audio: [Хомяк](https://freesound.org/people/lusania/sounds/815243/); автор: lusania; лицензия: CC0 https://creativecommons.org/publicdomain/zero/1.0/. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Golden_hamster_front_1.jpg](https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg); автор: Adamjennison111 at English Wikipedia; лицензия: CC BY 2.5 https://creativecommons.org/licenses/by/2.5. 
+
+## Морская свинка
+
+- audio: [Guinea Pig Chirping.ogg](https://commons.wikimedia.org/wiki/File:Guinea_Pig_Chirping.ogg); автор: myself; лицензия: Public domain . Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [George_the_amazing_guinea_pig.jpg](https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg); автор: See source page; лицензия: CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/. 
+
+## Попугай
+
+- audio: [Budgerigar chirping.ogg](https://commons.wikimedia.org/wiki/File:Budgerigar_chirping.ogg); автор: mary905; лицензия: Public domain . Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Budgerigar-male-strzelecki-qld.jpg](https://commons.wikimedia.org/wiki/File:Budgerigar-male-strzelecki-qld.jpg); автор: Benjamint444; лицензия: GFDL 1.2 http://www.gnu.org/licenses/old-licenses/fdl-1.2.html. 
+
+## Кролик
+
+- audio: [Rabbit oinks and squeaks.wav](https://commons.wikimedia.org/wiki/File:Rabbit_oinks_and_squeaks.wav); автор: kessir; лицензия: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Oryctolagus_cuniculus_-_euqirneto_-_419737670_(cropped).jpeg](https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_-_euqirneto_-_419737670_(cropped).jpeg); автор: euqirneto; лицензия: CC BY 4.0 https://creativecommons.org/licenses/by/4.0. 
+
+## Цыплёнок
+
+- audio: [Цыплёнок](https://freesound.org/people/DrinkingWindGames/sounds/572954/); автор: DrinkingWindGames; лицензия: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Yellow Chick.jpg](https://commons.wikimedia.org/wiki/File:Yellow_Chick.jpg); автор: Petr Kratochvil; лицензия: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en. 
+
+## Лиса
+
+- audio: [Red Fox (Vulpes vulpes) (W1CDR0001529 BD12).ogg](https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg); автор: See source page; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Portrait_of_a_red_fox_in_Rautas_fjällurskog_(4×3).jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg); автор: ClaudiaTen; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+
+## Белка
+
+- audio: [Tamiasciurus douglasii.ogg](https://commons.wikimedia.org/wiki/File:Tamiasciurus_douglasii.ogg); автор: Parande at English Wikipedia; лицензия: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Douglas_Squirrel_DSC3742vvc.jpg](https://commons.wikimedia.org/wiki/File:Douglas_Squirrel_DSC3742vvc.jpg); автор: VJAnderson; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+
+## Ёжик
+
+- audio: [Hedgehog O.ogg](https://commons.wikimedia.org/wiki/File:Hedgehog_O.ogg); автор: Ullus; лицензия: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Erinaceus_europaeus_LC0119.jpg](https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg); автор: Jörg Hempel; лицензия: CC BY-SA 2.0 de https://creativecommons.org/licenses/by-sa/2.0/de/deed.en. 
+
+## Лев
+
+- audio: [Lion raring-sound1TamilNadu178.ogg](https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg); автор: த*உழவன்; лицензия: Public domain . Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg](https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg); автор: Giles Laurent; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+
+## Тигр
+
+- audio: [Sumatran tiger (Panthera tigris sumatrae) vocalising.webm](https://commons.wikimedia.org/wiki/File:Sumatran_tiger_(Panthera_tigris_sumatrae)_vocalising.webm); автор: Brian Gratwicke; лицензия: CC BY 2.0 https://creativecommons.org/licenses/by/2.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg](https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg); автор: Charles J. Sharp; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+
+## Слон
+
+- audio: [Elephant voice - trumpeting.ogg](https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg); автор: தகவலுழவன்; лицензия: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg](https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg); автор: Giles Laurent; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 
+
+## Обезьянка
+
+- audio: [Sound-of-stump-tailed-macaque-(macaca-arctoides).ogg](https://commons.wikimedia.org/wiki/File:Sound-of-stump-tailed-macaque-(macaca-arctoides).ogg); автор: Rushenb; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Macaca_arctoides_624873256.jpg](https://commons.wikimedia.org/wiki/File:Macaca_arctoides_624873256.jpg); автор: Thomas Galewski; лицензия: CC BY 4.0 https://creativecommons.org/licenses/by/4.0. 
+
+## Дельфин
+
+- audio: [Дельфин](https://opengameart.org/content/dolphin-sounds); автор: ZooSpensefull.com; AntumDeluge; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [Tursiops_truncatus_01.jpg](https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg); автор: NASA; лицензия: Public domain . 
+
+## Тюлень
+
+- audio: [AudioElleSeals.oga](https://commons.wikimedia.org/wiki/File:AudioElleSeals.oga); автор: Hullwarren; лицензия: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0. Trimmed to up to 4.5 seconds, normalized and converted to mono MP3.
+- image: [2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg](https://commons.wikimedia.org/wiki/File:2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg); автор: Antoine Lamielle; лицензия: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0. 

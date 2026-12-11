@@ -94,5 +94,61 @@ window.LAPKI_ANIMAL_MEDIA = {
   "sparrow": {
     "audio": "./assets/audio/animal-quiz/sparrow.mp3",
     "image": "./assets/images/animal-quiz/sparrow.jpg"
+  },
+  "hamster": {
+    "audio": "./assets/audio/animal-quiz/hamster.mp3",
+    "image": "./assets/images/animal-quiz/hamster.jpg"
+  },
+  "guineapig": {
+    "audio": "./assets/audio/animal-quiz/guineapig.mp3",
+    "image": "./assets/images/animal-quiz/guineapig.jpg"
+  },
+  "parrot": {
+    "audio": "./assets/audio/animal-quiz/parrot.mp3",
+    "image": "./assets/images/animal-quiz/parrot.jpg"
+  },
+  "rabbit": {
+    "audio": "./assets/audio/animal-quiz/rabbit.mp3",
+    "image": "./assets/images/animal-quiz/rabbit.jpg"
+  },
+  "chick": {
+    "audio": "./assets/audio/animal-quiz/chick.mp3",
+    "image": "./assets/images/animal-quiz/chick.jpg"
+  },
+  "fox": {
+    "audio": "./assets/audio/animal-quiz/fox.mp3",
+    "image": "./assets/images/animal-quiz/fox.jpg"
+  },
+  "squirrel": {
+    "audio": "./assets/audio/animal-quiz/squirrel.mp3",
+    "image": "./assets/images/animal-quiz/squirrel.jpg"
+  },
+  "hedgehog": {
+    "audio": "./assets/audio/animal-quiz/hedgehog.mp3",
+    "image": "./assets/images/animal-quiz/hedgehog.jpg"
+  },
+  "lion": {
+    "audio": "./assets/audio/animal-quiz/lion.mp3",
+    "image": "./assets/images/animal-quiz/lion.jpg"
+  },
+  "tiger": {
+    "audio": "./assets/audio/animal-quiz/tiger.mp3",
+    "image": "./assets/images/animal-quiz/tiger.jpg"
+  },
+  "elephant": {
+    "audio": "./assets/audio/animal-quiz/elephant.mp3",
+    "image": "./assets/images/animal-quiz/elephant.jpg"
+  },
+  "monkey": {
+    "audio": "./assets/audio/animal-quiz/monkey.mp3",
+    "image": "./assets/images/animal-quiz/monkey.jpg"
+  },
+  "dolphin": {
+    "audio": "./assets/audio/animal-quiz/dolphin.mp3",
+    "image": "./assets/images/animal-quiz/dolphin.jpg"
+  },
+  "seal": {
+    "audio": "./assets/audio/animal-quiz/seal.mp3",
+    "image": "./assets/images/animal-quiz/seal.jpg"
   }
 };
